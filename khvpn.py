@@ -6,10 +6,10 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, CallbackQu
 from aiogram.enums.parse_mode import ParseMode
 
 # ТВОЙ ТОКЕН (получи у @BotFather)
-TOKEN = "ТВОЙ_ТОКЕН_СЮДА"
+TOKEN = "8771754965:AAGsFO3SnvT_IFavDvGpfYpi0jOfHZj2voA"
 
 # ТВОЙ TELEGRAM ID (узнай у @userinfobot)
-MANAGER_ID = 123456789  # ЗАМЕНИ НА СВОЙ ID
+MANAGER_ID = 6856589408  # ЗАМЕНИ НА СВОЙ ID
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
